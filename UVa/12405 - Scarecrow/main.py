@@ -8,7 +8,6 @@ def solve(A, N):
             ans = phi(n + 1)
         else:
             ans = 1 + phi(n + 3)
-
         return ans
 
     return phi(1)
@@ -19,7 +18,5 @@ def main():
         N = int(stdin.readline())
         A = stdin.readline().strip()
         print(f"Case {t + 1}: {solve(A, N)}")
-
-
 
 main()
